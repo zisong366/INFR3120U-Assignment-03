@@ -1,0 +1,109 @@
+<%- include('partials/header') %>
+
+<main class="container mt-5 mb-5">
+
+    <div class="assignment-form-card">
+
+        <h1>Add Assignment</h1>
+
+        <p class="form-description">
+            Enter the details of your new assignment.
+        </p>
+
+        <hr>
+
+        <form action="/assignments/add" method="POST">
+
+            <!-- Assignment Title -->
+            <div class="mb-4">
+                <label for="title" class="form-label">
+                    Assignment Title
+                </label>
+
+                <input type="text"
+                    id="title"
+                    name="title"
+                    class="form-control"
+                    placeholder="Enter assignment title"
+                    required>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <label for="course" class="form-label">
+                        Course
+                    </label>
+
+                    <input type="text"
+                    id="course"
+                    name="course"
+                    class="form-control"
+                    placeholder="e.g. INFR 3120U"
+                    required>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <label for="dueDate" class="form-label">
+                        Due Date
+                    </label>
+
+                    <input type="date"
+                        id="dueDate"
+                        name="dueDate"
+                        class="form-control"
+                        required>
+                </div>
+
+            </div>
+
+            <div class="mb-4">
+                <label for="description" class="form-label">
+                    Description
+                </label>
+
+                <textarea id="description"
+                        name="description"
+                        class="form-control"
+                        rows="4"
+                        placeholder="Enter assignment details..."></textarea>
+            </div>
+
+            <div class="mb-4">
+                <label for="status" class="form-label">
+                    Status
+                </label>
+
+                <select id="status"
+                        name="status"
+                        class="form-select">
+
+                    <option value="Pending">Pending</option>
+
+                    <option value="In Progress">
+                        In Progress
+                    </option>
+
+                    <option value="Completed">
+                        Completed
+                    </option>
+
+                </select>
+            </div>
+
+            <hr>
+
+            <button type="submit" class="btn btn-primary">
+                Save Assignment
+            </button>
+
+            <a href="/assignments"
+               class="btn btn-outline-secondary">
+                Cancel
+            </a>
+
+        </form>
+
+    </div>
+
+</main>
+
+<%- include('partials/footer') %>

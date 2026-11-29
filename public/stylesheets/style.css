@@ -1,0 +1,433 @@
+/* General website styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #233b59;
+    padding: 15px;
+}
+
+.navbar .nav-link {
+    color: white;
+}
+
+/* Home page content */
+.home-content {
+    background-color: #f5f5f5;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Home page heading */
+.home-content h1 {
+    color: #222222;
+    margin-bottom: 20px;
+}
+
+/* Home page description */
+.home-content p {
+    color:#555555;
+    margin-bottom: 25px;
+}
+
+/* Shared footer */
+footer {
+    background-color: #233b59;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* General website appearance */
+body {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+/* Page headings */
+h1 {
+    font-weight: bold;
+    color: #2b3653;
+    margin-bottom: 15px;
+}
+
+/* Navigation bar */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* Assignment table */
+.table {
+    background-color: white;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #2b3653;
+    color: white;
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 15px;
+}
+
+.table tbody tr:hover {
+    background-color: #e8edf5;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 6px;
+    padding: 8px 16px;
+}
+
+.btn-primary {
+    background-color: #4f46e5;
+    border-color: #4f46e5;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+    border-color: #4338ca;
+}
+
+/* Form fields */
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.form-label {
+    font-weight: bold;
+}
+
+/* Summary cards */
+.summary-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card h5 {
+    font-size: 16px;
+    color: #64748b;
+}
+
+.summary-card h2 {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* Assignment status colours */
+.status-pending {
+    color: #b45309;
+    background-color: #fef3c7;
+}
+
+.status-progress {
+    color: #1d4ed8;
+    background-color: #dbeafe;
+}
+
+.status-completed {
+    color: #166534;
+    background-color: #dcfce7;
+}
+
+.status-label {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Form container */
+.form-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Summary card improvements */
+.summary-card {
+    height: calc(100% - 20px);
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #2b3653;
+    transition: transform 0.2s;
+}
+
+.summary-card:hover {
+    transform: translateY(-4px);
+}
+
+.summary-card h5 {
+    margin-bottom: 12px;
+}
+
+.summary-card h2 {
+    font-size: 32px;
+}
+
+/* Assignment status badges */
+.badge {
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 20px;
+}
+
+/* Action buttons */
+.btn-sm {
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+/* Table alignment */
+.table td {
+    vertical-align: middle;
+}
+
+/* Table hover effect */
+.table tbody tr:hover {
+    background-color: #e8edf5;
+}
+
+/* Home page hero section */
+.home-hero {
+    background: linear-gradient(135deg, #2b3653, #414c78);
+    color: white;
+    padding: 80px 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Hero heading */
+.home-hero h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Hero description */
+.home-hero p {
+    color: #e2e8f0;
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+}
+
+/* Home page feature cards */
+.feature-card {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    height: 100%;
+    border-top: 5px solid #593be5;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+/* Feature card hover effect */
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Feature card headings */
+.feature-card h3 {
+    color: #2b3653;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Feature card descriptions */
+.feature-card p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Responsive home page */
+@media (max-width: 768px) {
+    .home-hero {
+        padding: 50px 20px;
+    }
+
+    .home-hero h1 {
+        font-size: 30px;
+    }
+
+    .home-hero p {
+        font-size: 16px;
+    }
+}
+
+/* Assignment form container */
+.assignment-form-card {
+    background-color: white;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 16px;
+    border-top: 5px solid #593be5;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Form heading */
+.assignment-form-card h1 {
+    color: #2b3653;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Form description */
+.form-description {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Form labels */
+.assignment-form-card .form-label {
+    color: #2b3653;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Input fields */
+.assignment-form-card .form-control,
+.assignment-form-card .form-select {
+    padding: 12px 15px;
+    border: 1px solid #dce1e7;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Input focus effect */
+.assignment-form-card .form-control:focus,
+.assignment-form-card .form-select:focus {
+    border-color: #593be5;
+    box-shadow: 0 0 0 3px rgba(89, 59, 229, 0.12);
+}
+
+/* Description field */
+.assignment-form-card textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Form buttons */
+.assignment-form-card .btn {
+    padding: 10px 22px;
+    border-radius: 8px;
+    margin-right: 8px;
+    margin-bottom: 5px;
+}
+
+/* Form separator */
+.assignment-form-card hr {
+    margin: 25px 0;
+    border-color: #dce1e7;
+}
+
+/* Mobile responsive form */
+@media (max-width: 768px) {
+    .assignment-form-card {
+        padding: 25px 20px;
+    }
+
+    .assignment-form-card h1 {
+        font-size: 28px;
+    }
+}
+
+/* Responsive assignment table */
+.table-responsive {
+    overflow-x: auto;
+    border-radius: 8px;
+}
+
+.table {
+    min-width: 650px;
+}
+
+/* Tablet responsive design */
+@media (max-width: 992px) {
+
+    .home-hero h1 {
+        font-size: 36px;
+    }
+
+    .feature-card {
+        padding: 25px 20px;
+    }
+}
+
+/* Mobile responsive design */
+@media (max-width: 576px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .home-hero {
+        padding: 40px 15px;
+    }
+
+    .home-hero h1 {
+        font-size: 28px;
+    }
+
+    .home-hero .btn {
+        display: block;
+        width: 100%;
+        margin: 10px 0 !important;
+    }
+
+    .assignment-form-card {
+        padding: 20px 15px;
+    }
+
+    .assignment-form-card .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .feature-card {
+        padding: 25px 15px;
+    }
+}
