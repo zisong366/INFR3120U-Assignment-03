@@ -121,3 +121,20 @@ INFR 3120U - Assignment 3
 Database credentials are stored using environment variables.
 The .env file and node_modules directory are excluded from
 the GitHub repository using .gitignore.
+
+## Code Resources and References
+
+### Course Materials
+- INFR 3120U - MEAN Stack Development Lecture Slides
+- INFR 3120U - MongoDB Lecture Slides
+
+### Additional Documentation
+- Node.js: https://nodejs.org/docs/latest/api/
+- Express.js: https://expressjs.com/
+- Mongoose: https://mongoosejs.com/docs/
+- MongoDB Atlas: https://www.mongodb.com/docs/atlas/
+- EJS: https://ejs.co/
+- Bootstrap: https://getbootstrap.com/
+- AWS Elastic Beanstalk:
+  https://docs.aws.amazon.com/elasticbeanstalk/
+- GitHub: https://docs.github.com/
