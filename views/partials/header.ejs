@@ -2,12 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width", initial-scale="1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Assignment Tracker</title>
 
     <link rel="stylesheet" href="/bootstrap/css/bootstrap.min.css">
-
     <link rel="stylesheet" href="/stylesheets/style.css">
 </head>
 <body>
@@ -17,9 +16,26 @@
 
         <a class="navbar-brand" href="/">Assignment Tracker</a>
 
-        <div class="navbar-nav flex-row">
+        <div class="navbar-nav flex-row align-items-center">
+
             <a class="nav-link me-3" href="/">Home</a>
-            <a class="nav-link" href="/assignments">Assignments</a>
+
+            <a class="nav-link me-3" href="/assignments">Assignments</a>
+
+            <% if (typeof user !== 'undefined' && user) { %>
+
+                <span class="navbar-text me-3">
+                    Welcome, <%= user.displayName || user.username %>
+                </span>
+
+                <a class="nav-link" href="/auth/logout">Logout</a>
+
+            <% } else { %>
+
+                <a class="nav-link" href="/auth/login">Login</a>
+
+            <% } %>
+
         </div>
     </div>
 </nav>

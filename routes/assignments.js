@@ -1,5 +1,6 @@
 const express = require('express');
 const router = express.Router();
+const ensureAuthenticated = require('../middleware/auth');
 
 // Import assignment controller
 const assignmentController = require('../controllers/assignment');
@@ -8,24 +9,18 @@ const assignmentController = require('../controllers/assignment');
 router.get('/', assignmentController.list);
 
 // Display Add Assignment page
-router.get('/add', assignmentController.showAdd);
+router.get('/add', ensureAuthenticated, assignmentController.showAdd);
 
 // Process Add Assignment form
-router.post('/add', assignmentController.create);
+router.post('/add', ensureAuthenticated, assignmentController.create);
 
 // Display Edit Assignment page
-router.get('/edit/:id', assignmentController.showEdit);
+router.get('/edit/:id', ensureAuthenticated, assignmentController.showEdit);
 
-// Update an existing assignment 
-router.post('/edit/:id', assignmentController.update);
-
-// Display edit assignment page
-router.get('/edit/:id', assignmentController.displayEdit);
-
-// Process edit assignment form
-router.post('edit/:id', assignmentController.processEdit);
+// Update an existing assignment
+router.post('/edit/:id', ensureAuthenticated, assignmentController.update);
 
 // Delete an assignment
-router.post('/delete/:id', assignmentController.delete);
+router.post('/delete/:id', ensureAuthenticated, assignmentController.delete);
 
 module.exports = router;
